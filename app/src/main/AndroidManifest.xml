@@ -1,0 +1,18 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <queries>
+        <package android:name="com.roblox.client" />
+    </queries>
+    <application
+        android:allowBackup="false"
+        android:label="Daishin Graphics"
+        android:theme="@style/Theme.DaishinGraphics">
+        <activity
+            android:name="com.daishin.graphics.MainActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+    </application>
+</manifest>
